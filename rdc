@@ -1,0 +1,6 @@
+#!/bin/tcsh
+
+swipl << %
+[reduce,$1].
+$1(X), time((reduce($1,X))).
+%
